@@ -1,0 +1,6 @@
+node_modules/
+.env
+dabba.sqlite
+dabba.sqlite-journal
+dabba.sqlite-wal
+dabba.sqlite-shm
